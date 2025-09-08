@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikai</title>
+    <link rel="stylesheet" href="assets/css/style.css" >
+</head>
+<body>
+    <div>
+    <video autoplay muted loop id="myVideo">
+        <source src="assets/landing_bg.mp4" type="video/mp4">
+    </video>
+    <header>
+     <div class="logo">
+        <img src="assets/logo.jpg" alt="Logo">
+    </div>
+
+    <nav class="navigation">
+        <a href="index.html" class="nav-item">HOME</a>
+        <a href="about.html" class="nav-item">ABOUT</a>
+        <a href="contact.html" class="nav-item">CONTACT</a>
+    </nav>
+    </header>
+        <section class="main">
+        <div class="main-content">
+            <div class="launching-text">Launching</div>
+            <div class="soon-text">SOON</div>
+        </div>
+        
+        <div class="side-content">
+            <div class="excellence-section">
+                <h2 class="excellence-title">Engineered for Excellence</h2>
+                <p class="excellence-text">
+                    Every NiKai product is built to deliver unmatched power, 
+                    reliability, and efficiency — without compromise. From home 
+                    essentials to cutting-edge electronics, we meet the highest 
+                    global standards to bring you performance that lasts.
+                </p>
+            </div>
+
+            <div class="experience-section">
+                <p class="experience-text">
+                    Experience the perfect blend of 
+                    strength, style, and trust.
+                </p>
+            </div>
+        </div>
+        </section>
+    </div>
+
+    
+<script>
+  // Get current file name (like "about.html")
+  const currentPage = window.location.pathname.split("/").pop();
+
+  // Select all links in the nav
+  const links = document.querySelectorAll("nav a");
+
+  // Loop through links and check which one matches
+  links.forEach(link => {
+    if (link.getAttribute("href") === currentPage) {
+      link.classList.add("active");   // highlight this one
+    } else {
+      link.classList.remove("active"); // make sure others are not active
+    }
+  });
+</script>
+    
+
+</body>
+</html>

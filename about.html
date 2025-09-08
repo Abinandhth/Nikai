@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikai</title>
+    <link rel="stylesheet" href="assets/css/style.css" >
+</head>
+<body>
+    <div>
+    <video autoplay muted loop id="myVideo">
+        <source src="assets/other.mp4" type="video/mp4">
+    </video>
+    <header>
+     <div class="logo">
+        <img src="assets/logo.jpg" alt="Logo">
+    </div>
+
+    <nav class="navigation">
+        <a href="index.html" class="nav-item">HOME</a>
+        <a href="about.html" class="nav-item">ABOUT</a>
+        <a href="contact.html" class="nav-item">CONTACT</a>
+    </nav>
+    </header>
+    <div class="container">
+            
+            
+            <div class="about-section">
+                <h1 class="section-title">ABOUT</h1>
+                
+                
+                
+                <div class="content">
+                    <p class="intro-text">
+                        Nikai is a future-focused brand integrating IoT, blockchain, AI, and emerging 
+                        technologies to build secure, connected, and intelligent solutions.
+                    </p>
+                    
+                    <p class="description-text">
+                        From smart cities to fintech platforms and industry automation, our innovations 
+                        combine power-packed performance with global standards to meet the demands of 
+                        high-growth markets.
+                    </p>
+                    
+                    <p class="mission-text">
+                        With a commitment to scalability, security, and sustainability, Nikai is positioned to 
+                        deliver lasting value for both customers and investors — shaping the next era of the 
+                        digital economy.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    
+<script>
+  // Get current file name (like "about.html")
+  const currentPage = window.location.pathname.split("/").pop();
+
+  // Select all links in the nav
+  const links = document.querySelectorAll("nav a");
+
+  // Loop through links and check which one matches
+  links.forEach(link => {
+    if (link.getAttribute("href") === currentPage) {
+      link.classList.add("active");   // highlight this one
+    } else {
+      link.classList.remove("active"); // make sure others are not active
+    }
+  });
+</script>
+
+</body>
+</html>
